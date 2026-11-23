@@ -1,0 +1,15 @@
+{
+  "source_output_folder": "2026_11_04",
+  "target_render_date": "2026-11-18",
+  "source_commit_sha": "1d039b61e627d5ffacb39b390774056bce303acb",
+  "fetched_at": "2026-11-23T08:06:34Z",
+  "prior_snapshot_folder": "2026_11_09",
+  "n_countries": 85,
+  "fallback_used": true,
+  "fallback_reason": "Output/2026_11_18 missing (pipeline or render failure that day) <e2><80><94> fell back to nearest earlier folder Output/2026_11_04",
+  "environment_probe": {
+    "r_version": "R version 4.3.3 (2024-02-29)",
+    "platform": "x86_64-pc-linux-gnu",
+    "probed_at": "2026-11-23T08:06:35Z"
+  }
+}
